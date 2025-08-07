@@ -15,7 +15,7 @@ const {
 const app = express();
 const corsOptions = {
   // IMPORTANT: If your frontend runs on a different port, change it here. e.g., 'http://localhost:3002'
-  origin: "http://localhost:3002",
+  origin: "https://crypto-wallet-backend-8nr9.vercel.app/",
   methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
   allowedHeaders: ["Content-Type"],
 };
